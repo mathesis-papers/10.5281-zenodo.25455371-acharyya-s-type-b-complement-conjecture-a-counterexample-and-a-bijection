@@ -1,0 +1,291 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:acharyya-2024-conjecture-20-pointwise-refutation:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Combinatorics/QStirling/AcharyyaConjectureTwentyRefutation.lean#L124"
+      },
+      "lineage": "collected:acharyya-2024-conjecture-20-pointwise-refutation:s1",
+      "macros": {
+        "\\parts": "\\mathcal{S}_B",
+        "\\rcb": "\\operatorname{rcb}_B",
+        "\\ros": "\\operatorname{ros}_B"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "acharyya-2024-conjecture-20-pointwise-refutation",
+      "scope": "in_scope",
+      "statement": "The identity \\(\\rcb(f(\\pi))=\\ros(\\pi)+k(k-1)\\) for all \\(\\pi\\in\\parts(\\langle n\\rangle,k)\\) is false. A witness at \\((n,k)=(3,1)\\) has \\(\\ros(\\pi)=2\\) and \\(\\rcb(f(\\pi))=1\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Acharyya's type B complement conjecture: a counterexample and a bijection for the distribution",
+      "toolchain": null,
+      "version": 1,
+      "work": "acharyya-2024-conjecture-20-pointwise-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:acharyya-2024-conjecture-20-pointwise-refutation:1:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Combinatorics/QStirling/AcharyyaConjectureTwentyRefutation.lean#L124"
+      },
+      "lineage": "collected:acharyya-2024-conjecture-20-pointwise-refutation:s2",
+      "macros": {
+        "\\parts": "\\mathcal{S}_B",
+        "\\rcb": "\\operatorname{rcb}_B",
+        "\\ros": "\\operatorname{ros}_B"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "acharyya-2024-conjecture-20-pointwise-refutation",
+      "scope": "in_scope",
+      "statement": "For \\(k=1\\), let \\(A=\\{|s|:s\\in S_1\\}\\), \\(m=|A|\\), and \\(p=|S_1\\cap\\{1,\\ldots,n\\}|\\). The discrepancy \\(\\rcb(f(\\pi))-\\ros(\\pi)\\) is zero if \\(\\max A\\in S_2\\), and is \\(m-2p\\) if \\(\\max A\\in S_1\\). In particular the pointwise identity holds exactly when there is no swap or the swapped blocks have equally many positive letters.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Acharyya's type B complement conjecture: a counterexample and a bijection for the distribution",
+      "toolchain": null,
+      "version": 1,
+      "work": "acharyya-2024-conjecture-20-pointwise-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:acharyya-2024-conjecture-20-pointwise-refutation:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Combinatorics/QStirling/AcharyyaConjectureTwentyRefutation.lean#L124"
+      },
+      "lineage": "collected:acharyya-2024-conjecture-20-pointwise-refutation:s3",
+      "macros": {
+        "\\parts": "\\mathcal{S}_B",
+        "\\rcb": "\\operatorname{rcb}_B",
+        "\\ros": "\\operatorname{ros}_B"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "acharyya-2024-conjecture-20-pointwise-refutation",
+      "scope": "in_scope",
+      "statement": "For fixed \\(0\\le k\\le n\\) the pointwise identity holds throughout the class exactly when \\(k=0\\), \\(k=n\\), or \\((n,k)=(2,1)\\). Thus \\(3\\) is the smallest possible \\(n\\) for failure.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Acharyya's type B complement conjecture: a counterexample and a bijection for the distribution",
+      "toolchain": null,
+      "version": 1,
+      "work": "acharyya-2024-conjecture-20-pointwise-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:acharyya-2024-conjecture-20-pointwise-refutation:1:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Combinatorics/QStirling/AcharyyaConjectureTwentyRefutation.lean#L124"
+      },
+      "lineage": "collected:acharyya-2024-conjecture-20-pointwise-refutation:s4",
+      "macros": {
+        "\\parts": "\\mathcal{S}_B",
+        "\\rcb": "\\operatorname{rcb}_B",
+        "\\ros": "\\operatorname{ros}_B"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "acharyya-2024-conjecture-20-pointwise-refutation",
+      "scope": "in_scope",
+      "statement": "The digit sequences correspond bijectively to standard partitions with closer set \\(C\\), with\n\\[\n       \\rcb=K+\\sum_{x\\notin C}d_x,\\qquad\n       Z=\\{x\\in[n]\\setminus C:d_x=2j_x\\}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Acharyya's type B complement conjecture: a counterexample and a bijection for the distribution",
+      "toolchain": null,
+      "version": 1,
+      "work": "acharyya-2024-conjecture-20-pointwise-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:acharyya-2024-conjecture-20-pointwise-refutation:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Combinatorics/QStirling/AcharyyaConjectureTwentyRefutation.lean#L124"
+      },
+      "lineage": "collected:acharyya-2024-conjecture-20-pointwise-refutation:s5",
+      "macros": {
+        "\\parts": "\\mathcal{S}_B",
+        "\\rcb": "\\operatorname{rcb}_B",
+        "\\ros": "\\operatorname{ros}_B"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "acharyya-2024-conjecture-20-pointwise-refutation",
+      "scope": "in_scope",
+      "statement": "There is a bijection \\(G\\) of \\(\\parts(\\langle n\\rangle,k)\\) with\n\\[\n C(G\\pi)=R(O(\\pi)),\\quad Z(G\\pi)=R(Z(\\pi)),\\quad\n \\rcb(G\\pi)=K+\\ros(\\pi).\n\\]\nConsequently the generating function in Conjecture~3.16 holds.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Acharyya's type B complement conjecture: a counterexample and a bijection for the distribution",
+      "toolchain": null,
+      "version": 1,
+      "work": "acharyya-2024-conjecture-20-pointwise-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:acharyya-2024-conjecture-20-pointwise-refutation:1:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Combinatorics/QStirling/AcharyyaConjectureTwentyRefutation.lean#L124"
+      },
+      "lineage": "collected:acharyya-2024-conjecture-20-pointwise-refutation:s6",
+      "macros": {
+        "\\parts": "\\mathcal{S}_B",
+        "\\rcb": "\\operatorname{rcb}_B",
+        "\\ros": "\\operatorname{ros}_B"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "acharyya-2024-conjecture-20-pointwise-refutation",
+      "scope": "in_scope",
+      "statement": "Let \\(p\\) be a second indeterminate, \\(D=\\rcb-K\\), and \\(L(C)=\\sum_{x\\in[n]\\setminus C}2j_x\\). Then\n\\[\n \\sum_{\\pi:\\,C(\\pi)=C}p^{L(C)-D(\\pi)}q^{D(\\pi)}\n   =\\prod_{x\\in[n]\\setminus C}\\Big(\\sum_{a=0}^{2j_x}p^{2j_x-a}q^a\\Big).\n\\]\nThe sum \\(T_{n,k}\\) over all \\(k\\)-subsets satisfies \\(T_{0,0}=1\\), vanishes outside \\(0\\le k\\le n\\), and for \\(n>0\\) satisfies\n\\[\n T_{n,k}=T_{n-1,k-1}+\\Big(\\sum_{a=0}^{2k}p^{2k-a}q^a\\Big)T_{n-1,k}.\n\\]\nIn particular \\(S_B[n,1]=\\sum_{i=0}^{n-1}(1+q+q^2)^i\\) for \\(n\\ge1\\), the row polynomial of \\cite{oeis} at index \\(n-1\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Acharyya's type B complement conjecture: a counterexample and a bijection for the distribution",
+      "toolchain": null,
+      "version": 1,
+      "work": "acharyya-2024-conjecture-20-pointwise-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:acharyya-2024-conjecture-20-pointwise-refutation:1:s7",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "54f8703855aabc3811eabb5784e8038e28572aa8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Combinatorics/QStirling/AcharyyaConjectureTwentyRefutation.lean#L124"
+      },
+      "lineage": "collected:acharyya-2024-conjecture-20-pointwise-refutation:s7",
+      "macros": {
+        "\\parts": "\\mathcal{S}_B",
+        "\\rcb": "\\operatorname{rcb}_B",
+        "\\ros": "\\operatorname{ros}_B"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "acharyya-2024-conjecture-20-pointwise-refutation",
+      "scope": "in_scope",
+      "statement": "The standard sum of \\(q^{\\operatorname{lob}'_B}\\) is \\(q^kN_{n,k}\\). For the ordered sum, fix the opener set \\(O\\) and a permutation of the \\(k\\) pairs indexed by increasing minimum. Let \\(b_i\\) count the larger indices preceding \\(i\\) in this permutation. For \\(x\\notin O\\) put \\(t_x=\\#\\{o\\in O:o<x\\}\\) and let \\(a_i(x)\\) count indices greater than \\(t_x\\) preceding \\(i\\). The contribution of this order and opener set is\n\\[\n (1+q)^k q^{2\\sum_i b_i}\n \\prod_{x\\in[n]\\setminus O}\\left(1+2\\sum_{i=1}^{t_x}q^{2a_i(x)}\\right).\n\\]\nIn particular for \\(k=1\\) the ordered sum is \\((1+q)N_{n,1}\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Acharyya's type B complement conjecture: a counterexample and a bijection for the distribution",
+      "toolchain": null,
+      "version": 1,
+      "work": "acharyya-2024-conjecture-20-pointwise-refutation"
+    }
+  ]
+}

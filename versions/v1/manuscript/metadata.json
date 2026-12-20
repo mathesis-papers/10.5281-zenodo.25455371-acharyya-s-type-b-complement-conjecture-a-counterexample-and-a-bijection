@@ -1,0 +1,23 @@
+{
+  "id": "acharyya-2024-conjecture-20-pointwise-refutation",
+  "revision": 1,
+  "problem_ids": [
+    "acharyya-2024-conjecture-20-pointwise-refutation"
+  ],
+  "topic": "Acharyya's pointwise complement identity for standard type B set partitions",
+  "title": "Acharyya's type B complement conjecture: a counterexample and a bijection for the distribution",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We refute the pointwise identity in Acharyya's Conjecture 3.16 (Ars Combinatoria 162, p. 198, arXiv:2404.14439v1, Conjecture 20, p. 8) and prove its generating function for every number of nonzero block pairs. Standardization can reverse a pair even at n = 3. A different bijection transfers the inversion count with the predicted shift, reflecting both the pair minima and the positive zero-block letters.",
+  "summary": "The identity holds throughout a parameter class exactly for k = 0, k = n or (n,k) = (2,1). A bijection with prescribed pair maxima proves the shifted distribution for all n and k.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/54f8703855aabc3811eabb5784e8038e28572aa8/D5/S3/Combinatorics/QStirling/AcharyyaConjectureTwentyRefutation.lean#L124"
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Acharyya's type B complement conjecture: a counterexample and a bijection for the distribution"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/acharyya-2024-conjecture-20-pointwise-refutation?version=1"
+license: "CC-BY-4.0"

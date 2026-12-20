@@ -1,0 +1,31 @@
+Witness gives ros = 2 and rcb after standardization = 1.
+n=0 k=0 partitions=1 pointwise_failures=0
+n=1 k=0 partitions=1 pointwise_failures=0
+n=1 k=1 partitions=1 pointwise_failures=0
+n=2 k=0 partitions=1 pointwise_failures=0
+n=2 k=1 partitions=4 pointwise_failures=0
+n=2 k=2 partitions=1 pointwise_failures=0
+n=3 k=0 partitions=1 pointwise_failures=0
+n=3 k=1 partitions=13 pointwise_failures=2
+n=3 k=2 partitions=9 pointwise_failures=4
+n=3 k=3 partitions=1 pointwise_failures=0
+n=4 k=0 partitions=1 pointwise_failures=0
+n=4 k=1 partitions=40 pointwise_failures=10
+n=4 k=2 partitions=58 pointwise_failures=38
+n=4 k=3 partitions=16 pointwise_failures=8
+n=4 k=4 partitions=1 pointwise_failures=0
+n=5 k=0 partitions=1 pointwise_failures=0
+n=5 k=1 partitions=121 pointwise_failures=38
+n=5 k=2 partitions=330 pointwise_failures=257
+n=5 k=3 partitions=170 pointwise_failures=126
+n=5 k=4 partitions=25 pointwise_failures=16
+n=5 k=5 partitions=1 pointwise_failures=0
+n=6 k=0 partitions=1 pointwise_failures=0
+n=6 k=1 partitions=364 pointwise_failures=128
+n=6 k=2 partitions=1771 pointwise_failures=1486
+n=6 k=3 partitions=1520 pointwise_failures=1291
+n=6 k=4 partitions=395 pointwise_failures=320
+n=6 k=5 partitions=36 pointwise_failures=24
+n=6 k=6 partitions=1 pointwise_failures=0
+4885 partitions. All fixed-maximum, weight, zero-set and bijection checks passed.
+26348 ordered partitions through n=5. All left-opener products agree.
